@@ -1,5 +1,7 @@
 # PR Watch
 
+[![Tests](https://github.com/hlNaveen/pr-watch/actions/workflows/tests.yml/badge.svg?branch=main)](https://github.com/hlNaveen/pr-watch/actions/workflows/tests.yml)
+
 Check public GitHub pull requests from the terminal. PR Watch uses the GitHub REST API, needs no token or external packages, and never writes to a repository.
 
 ## Quick start
